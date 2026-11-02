@@ -74,9 +74,9 @@ utils.sendMessage(msg, Map, IRequestListener)              → 15 秒回调
 
 ```
 甲骨文  4 OCPU / 24 GB（Always Free 上限，不扣费）
-        www.ccios.de → 64.181.247.149
+        www.ccios.de → <OCI 甲骨文服务器>
         91 视频站 :9191（systemd video-site-91）
-DMIT    154.17.236.55:48222（ssh -i ~/.ssh/dmit_key）
+DMIT    <DMIT 服务器>:48222（ssh -i ~/.ssh/dmit_key）
         x-ui 节点 9 条入站；IPv6 出站通、入站不通
 续火花配置  ~/spark-config（:47200）→ https://www.ccios.de/spark/?token=***
 ```
