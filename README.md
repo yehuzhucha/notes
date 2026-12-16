@@ -9,6 +9,7 @@
 | 抖音模块（FreedomPlus 定制） | [freedomplus-custom](https://github.com/yehuzhucha/freedomplus-custom) | 36.8.0 适配、续火花修复、经验教训 |
 | 小红书模块 | [xhs-module-notes](https://github.com/yehuzhucha/xhs-module-notes) | 免 root 补丁版登录结论、QuietBox 结构 |
 | 论文降 AIGC | [paperpass-aigc-playbook](https://github.com/yehuzhucha/paperpass-aigc-playbook) | 提示词 + 13 版实测数据 |
+| 临时 root + LSPosed（一加 Ace 3 Pro） | [docs/一加Ace3Pro临时root-LSPosed-2026-12-16](https://github.com/yehuzhucha/notes/blob/main/docs/%E4%B8%80%E5%8A%A0Ace3Pro%E4%B8%B4%E6%97%B6root-LSPosed-2026-12-16.md) | ColorOS secureguard 拦 ksud 导致 Zygisk/LSPosed 不注入 |
 
 ## 核心结论（2026-10-30）
 
@@ -93,3 +94,6 @@ DMIT    <DMIT 服务器>:48222（ssh -i ~/.ssh/dmit_key）
 - 续火花「假成功」排查 → 定位发送链路 → v19 修好
 - 小红书补丁版登录结论：不可行
 - 抖音模块经验教训整理
+
+### 2026-12-16
+- 一加 Ace 3 Pro 临时 root + LSPosed：ColorOS secureguard 拦 /data/adb/ksud，ksud 用户态没跑起来 → 拷到 /data/local/tmp/kd 手跑 post-fs-data/services 后再 setprop ctl.restart zygote，LSPosed connected。
