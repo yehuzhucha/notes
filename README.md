@@ -8,6 +8,7 @@
 |---|---|---|
 | 抖音模块（FreedomPlus 定制） | [freedomplus-custom](https://github.com/yehuzhucha/freedomplus-custom) | 36.8.0 适配、续火花修复、经验教训 |
 | 小红书模块 | [xhs-module-notes](https://github.com/yehuzhucha/xhs-module-notes) | 免 root 补丁版登录结论、QuietBox 结构 |
+| 临时 root 一键 App | [rootbox](https://github.com/yehuzhucha/rootbox) | GhostKey+Shizuku 自动化、LSPosed 修复、踩坑 |
 | 论文降 AIGC | [paperpass-aigc-playbook](https://github.com/yehuzhucha/paperpass-aigc-playbook) | 提示词 + 13 版实测数据 |
 | 临时 root + LSPosed（一加 Ace 3 Pro） | [docs/一加Ace3Pro临时root-LSPosed-2026-12-16](https://github.com/yehuzhucha/notes/blob/main/docs/%E4%B8%80%E5%8A%A0Ace3Pro%E4%B8%B4%E6%97%B6root-LSPosed-2026-12-16.md) | ColorOS secureguard 拦 ksud 导致 Zygisk/LSPosed 不注入 |
 
@@ -97,3 +98,8 @@ DMIT    <DMIT 服务器>:48222（ssh -i ~/.ssh/dmit_key）
 
 ### 2026-12-16
 - 一加 Ace 3 Pro 临时 root + LSPosed：ColorOS secureguard 拦 /data/adb/ksud，ksud 用户态没跑起来 → 拷到 /data/local/tmp/kd 手跑 post-fs-data/services 后再 setprop ctl.restart zygote，LSPosed connected。
+### 2026-12-17
+- rootbox v0.1.6：一键临时 root + LSPosed 修复（Shizuku→GhostKey→su→zygote，相机自动修复）
+- 续火花网页版在 Termux 家宽 IPv6 跑通（webd 18722 + qrloop + cookie 恢复 + 15s 间隔）
+- ColorOS 安装器替换：社区模块不适配本机，已放弃并恢复
+- 详情：[docs/临时root一键rootbox与续火花网页版-2026-12-17.md](docs/临时root一键rootbox与续火花网页版-2026-12-17.md)
